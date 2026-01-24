@@ -55,6 +55,9 @@ building the future of e-sports management at <a href="https://competesync.gg"><
 
 | Certification                                                                                                             | Authority |
 | :------------------------------------------------------------------------------------------------------------------------ | :-------- |
+| [**Fortinet Certified Fundamentals Cybersecurity**](https://www.credly.com/earner/earned/badge/bd4bc59c-8303-46ff-a8c8-4fcea1c3d238)             | Fortinet     |
+| [**Getting Started in Cybersecurity 3.0**](https://www.credly.com/earner/earned/badge/455206a0-668c-45eb-97ea-7b9c3e74d22e)           | Fortinet     |
+| [**Introduction to the Threat Landscape 3.0**](https://www.credly.com/earner/earned/badge/7ae42f02-ba94-4e7a-89d0-a9e26aaadb9b)             | Fortinet     |
 | [**Certified Ethical Hacker**](https://www.credly.com/badges/6c2ca9cd-b171-4792-9ef0-6d71d0698769/public_url)             | Cisco     |
 | [**IT Essentials**](https://www.credly.com/badges/9419dcb0-2258-4bc2-abba-c3492ceebf3b/public_url)                        | Cisco     |
 | [**Network Addressing & Troubleshooting**](https://www.credly.com/badges/104c3b3f-31e4-4ed0-9672-bfbff810df02/public_url) | Cisco     |
