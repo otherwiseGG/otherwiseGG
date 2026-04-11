@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/profile.jpg" width="200" />
-
 # B E N J A M I N
 
 ### Full Stack Developer · Cybersecurity Analyst · Cloud Infrastructure Engineer
