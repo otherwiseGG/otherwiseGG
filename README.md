@@ -4,7 +4,7 @@
 
 ### Full Stack Developer · Cybersecurity Analyst · Cloud Infrastructure Engineer
 
-25, from Hannover, Germany. E-Sports Player and Enthusiast working in E-Sports.<br/>
+26, from Hannover, Germany. E-Sports Player and Enthusiast working in E-Sports.<br/>
 building the future of e-sports management at <a href="https://competesync.com"><strong>CompeteSync</strong></a>
 
 <br/>
