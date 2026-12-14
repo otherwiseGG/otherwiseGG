@@ -2,7 +2,7 @@
 
 # B E N J A M I N
 
-### Full Stack Developer · Cybersecurity Analyst · Cloud Infrastructure Engineer
+### Full Stack Developer · IT-Security Consultant · Cloud Infrastructure Engineer
 
 26, from Hannover, Germany. E-Sports Player and Enthusiast working in E-Sports.<br/>
 building the future of e-sports management at <a href="https://competesync.com"><strong>CompeteSync</strong></a>
